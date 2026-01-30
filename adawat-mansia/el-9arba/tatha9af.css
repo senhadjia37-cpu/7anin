@@ -1,0 +1,78 @@
+*{
+    font-family:'Segoe UI', Tahoma, 'Geneva', Verdana, sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    color: rgb(43, 33,24);
+    
+}
+body{
+    background-color: rgb(250, 248, 244);
+}
+.hwayj{
+    width:97%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+.haja{
+    border: solid 2px rgb(230,220,205);
+    border-radius: 8px;
+    width:500px;
+    height: auto;
+    margin-left: 24px;
+    padding-bottom: 30px;
+    background-color: RGB(250, 247, 242);
+    margin-top: 16px;
+    margin-bottom: 16px;
+    box-shadow: 0px 4px 12px  rgba(0,0,0,0.08);
+    transition-duration: 0.3s;
+    margin-left: 12.5%;
+    margin-top:5% ;
+    margin-right: 12.5% ;
+    height: auto;
+    text-align: right;
+    padding: 35px 40px;
+    font-size: 16px;
+    background-color: white;
+    box-shadow: rgba(0, 0, 0, 0.12);
+
+}
+.haja:hover{
+    box-shadow: rgba(0, 0, 0, 0.16);
+}
+h1{
+    font-size:15px;
+    
+}
+p{
+    font-size: 17px;
+    color: rgb(96, 90, 82);
+}
+.hwyag{
+    display: flex;
+    justify-content: center;
+    align-content:flex-end ;
+    margin-top: 50px;
+    width: 100%;
+   
+    
+}
+.hwyag1{
+    text-decoration: none;
+    color: white;
+}
+.hwyag2{
+        width: 80px;
+    height: 32px;
+    border-radius: 8px;
+    background-color: rgb(122, 94, 66);
+    color: white;
+    
+}
+.hwyag2:hover{
+    background-color:rgb(102, 78, 54);
+}
+body{
+    background-color: rgb(250, 248, 244);
+}

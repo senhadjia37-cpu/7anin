@@ -1,0 +1,62 @@
+*{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(96, 93, 86);
+}
+body{
+    background-color:  rgb(248, 246, 242);
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    border: 0px solid black;
+    border-radius: 15px;
+    align-items: center;
+    justify-content: center;
+    width: 800px; height:820px;
+   position: static;
+   margin: 120px 200px;
+   box-shadow: 0px 0px 10px 2px rgba(0, 0, 0, 0.12);
+   background-color: white;
+}
+.ingnup{
+    color: rgb(74, 52, 36);
+    text-shadow: rgb(120, 115, 105);
+}
+.c{
+    font-size: 22px;
+    color: rgb(120, 115, 105);
+}
+.ana{
+margin:  10px 10px;
+width: 500px;height: 50px;
+display: flex;
+flex-direction: column;
+padding: 7px 7px;
+background-color: rgba(red, green, blue, 0,000000000000000000000000000000000000000000000001);
+}
+.howa{
+    margin: 20px 20px;
+width: 400px;height: 70px;
+display: flex;
+flex-direction: column;
+padding: 7px 7px;               
+border-radius: 15px; 
+ background-color: rgb(63, 110, 88);
+  color: rgb(255, 255, 255);
+  box-shadow: rgba(0, 0, 0, 0.12);
+}
+.howa:hover{
+  background-color: rgb(52,96,76);
+}
+.y{
+    height: 40px;
+}
+.how{
+  margin: 20px 20px;
+  width: 400px;height: 70px;
+  display: flex;
+  flex-direction: column;
+  padding: 7px 7px;
+  border-radius: 15px;
+
+}
